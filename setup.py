@@ -13,7 +13,7 @@ setup(
     version="0.9.5",
     author="Kow Kuroda & Claude",
     author_email="kow.k@ks.kyorin-u.ac.jp",
-    description="From sense discovery to sense induction via simulated self-repair",
+    description="From sense discovery to sense induction via Spectral Sense Recovery (SSR)",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/kow-k/sense-explorer",

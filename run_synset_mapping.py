@@ -184,7 +184,7 @@ def anchor_based_separation(word: str, embeddings: dict,
     sense vectors as the mean of anchors for each sense.
 
     This is a simplified version — SenseExplorer's approach is more
-    sophisticated with its simulated self-repair.
+    sophisticated with its Spectral Sense Recovery (SSR).
     """
     if word not in embeddings:
         raise ValueError(f"'{word}' not in embeddings")

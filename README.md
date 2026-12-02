@@ -1,6 +1,8 @@
 # SenseExplorer
 
-**From Sense Discovery to Sense Induction via Simulated Self-Repair**
+**From Sense Discovery to Sense Induction via Spectral Sense Recovery (SSR)**
+
+*About the name.* SSR originally stood for *Simulated Self-Repair*: noisy copies of the word vector were pulled toward cluster centroids. That repair step leaves the centroids essentially unchanged (cosine 0.998–0.999) and adds no accuracy, so SSR is now read as *Spectral Sense Recovery*: the senses come from spectrally partitioning a word's nearest neighbors. The repair step is still implemented, and function and parameter names keep the original wording.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
@@ -29,7 +31,7 @@ Two complementary operations for understanding sense structure:
 
 | Operation | Method | Input | Output | Question Answered |
 |-----------|--------|-------|--------|-------------------|
-| **Sense Separation** | SSR (Self-Repair) | A polysemous word | Multiple sense vectors | "What senses does this word have?" |
+| **Sense Separation** | SSR (Spectral Sense Recovery) | A polysemous word | Multiple sense vectors | "What senses does this word have?" |
 | **Concept Distillation** | IVA (Iterative Vector Averaging) | A set of words | Shared direction | "What do these words share?" |
 
 SSR **discovers** structure within a word. IVA **extracts** structure across words.

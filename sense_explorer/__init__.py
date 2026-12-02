@@ -1,6 +1,6 @@
 """
-SenseExplorer: From Sense Discovery to Sense Induction via Simulated Self-Repair
-=================================================================================
+SenseExplorer: From Sense Discovery to Sense Induction via Spectral Sense Recovery
+===================================================================================
 
 A lightweight, training-free framework for exploring word sense structure
 in static embeddings using biologically-inspired self-repair.

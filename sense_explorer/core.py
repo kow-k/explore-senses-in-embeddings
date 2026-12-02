@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-SenseExplorer: From Sense Discovery to Sense Induction via Simulated Self-Repair
-=================================================================================
+SenseExplorer: From Sense Discovery to Sense Induction via Spectral Sense Recovery
+===================================================================================
 
 A lightweight, training-free framework for exploring word sense structure
 in static embeddings (GloVe, Word2Vec, FastText, etc.).
@@ -132,7 +132,7 @@ except ImportError:
 
 class SenseExplorer:
     """
-    Explore word sense structure via simulated self-repair.
+    Explore word sense structure via Spectral Sense Recovery (SSR).
     
     Two operational modes:
     
@@ -2083,7 +2083,7 @@ class SenseExplorer:
         sense_loyal: bool = True
     ) -> Dict[str, np.ndarray]:
         """
-        Run simulated self-repair to discover sense-specific embeddings.
+        Run SSR's self-repair step to discover sense-specific embeddings.
         
         This is the core algorithm (attractor-following):
           1. Create seeded noisy copies (each copy is seeded toward a specific sense)
@@ -3074,7 +3074,7 @@ def main():
     import argparse
     
     parser = argparse.ArgumentParser(
-        description='SenseExplorer: Sense Discovery via Simulated Self-Repair',
+        description='SenseExplorer: Sense Discovery via Spectral Sense Recovery (SSR)',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
