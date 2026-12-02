@@ -3,14 +3,18 @@
 Setup script for SenseExplorer package.
 """
 
+import re
 from setuptools import setup, find_packages
+
+with open("sense_explorer/_version.py", encoding="utf-8") as fh:
+    VERSION = re.search(r'__version__ = "([^"]+)"', fh.read()).group(1)
 
 with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
     name="sense-explorer",
-    version="0.9.5",
+    version=VERSION,
     author="Kow Kuroda & Claude",
     author_email="kow.k@ks.kyorin-u.ac.jp",
     description="From sense discovery to sense induction via Spectral Sense Recovery (SSR)",

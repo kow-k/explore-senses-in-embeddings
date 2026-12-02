@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
-[![Version](https://img.shields.io/badge/version-0.9.5-green.svg)](https://github.com/kow-k/sense-explorer)
+[![Version](https://img.shields.io/badge/version-0.9.6-green.svg)](https://github.com/kow-k/sense-explorer)
 
 A lightweight, training-free framework for exploring word sense structure in static embeddings (GloVe, Word2Vec, FastText).
 
@@ -70,6 +70,10 @@ The same attractor-following mechanism operates across the entire supervision sp
 | **Embedding Merger** | `merge_with()` | Cross-embedding | Align senses across multiple embeddings |
 | **Polarity Classification** | `get_polarity()` | Supervised | Seed-guided polarity axis (97%) |
 | **Sense Geometry** | `localize_senses()` | Post-analysis | Geometric structure of separated senses |
+
+**What's new in v0.9.6**:
+- **Name**: SSR is now read as *Spectral Sense Recovery* (formerly *Simulated Self-Repair*); code names unchanged
+- **Single-source version**: the version lives in `sense_explorer/_version.py`, read by `setup.py` and the package
 
 **What's new in v0.9.5**:
 - **JSON export utilities**: `extract_senses_to_json.py` and `extract_baseline_to_json.py` export sense vectors (SSR-separated or bare baseline) to JSON for downstream cross-word clustering experiments; installed as the `sense-explorer-extract-senses` and `sense-explorer-extract-baseline` console commands
@@ -515,6 +519,7 @@ from sense_explorer.distillation import (
 
 ## Version History
 
+- **v0.9.6**: SSR renamed Spectral Sense Recovery; single-source version (`sense_explorer/_version.py`)
 - **v0.9.5**: JSON export utilities (`extract_senses_to_json.py`, `extract_baseline_to_json.py`) for cross-word clustering experiments
 - **v0.9.4**: Word2Vec-header auto-detection for text-format embedding loading
 - **v0.9.3**: Merger subpackage (`sense_explorer.merger`), spectral-hierarchical clustering, staged merger, comprehensive test suite, distillation module

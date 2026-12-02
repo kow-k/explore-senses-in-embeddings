@@ -46,7 +46,10 @@ License: MIT
 Repository: https://github.com/kow-k/sense-explorer
 """
 
-__version__ = "0.9.5"
+try:
+    from ._version import __version__
+except ImportError:  # run as a script
+    from _version import __version__
 __author__ = "Kow Kuroda & Claude"
 
 import numpy as np

@@ -64,7 +64,7 @@ Basic Usage:
 
 Author: Kow Kuroda (Kyorin University) & Claude (Anthropic)
 License: MIT
-Version: 0.9.5
+Version: 0.9.6
 """
 
 from .core import (
@@ -123,7 +123,7 @@ try:
 except ImportError:
     DISTILLATION_AVAILABLE = False
 
-__version__ = "0.9.5"
+from ._version import __version__
 __author__ = "Kow Kuroda & Claude"
 
 __all__ = [
